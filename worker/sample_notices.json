@@ -1,0 +1,8 @@
+[
+  { "system": "metrobus", "line": "Línea 1", "station": "Insurgentes", "direction": "hacia El Caminero",
+    "title": "[DEMO] Estación cerrada", "text": "Aviso de prueba: la estación permanece cerrada por obras." },
+  { "system": "metro", "line": "Línea 3",
+    "title": "[DEMO] Marcha lenta", "text": "Aviso de prueba: marcha lenta de trenes en ambos sentidos." },
+  { "system": "metro", "line": "Línea 12",
+    "title": "[DEMO] Servicio parcial", "text": "Aviso de prueba: servicio parcial entre dos estaciones." }
+]

@@ -1,0 +1,5 @@
+# Python 3.11+
+requests>=2.32
+supabase>=2.5
+python-dotenv>=1.0
+gtfs-realtime-bindings>=1.0   # solo si alguna fuente publica GTFS-Realtime (protobuf)
